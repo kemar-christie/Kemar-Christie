@@ -1,9 +1,6 @@
 # Hi there👋, Welcome!
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="Kemar_Card_Dark_GitHub.png">
-  <img width="100%" alt="Kemar O. Christie, Junior Quality Assurance Engineer, kemarchristie.link" src="Kemar_Card_Light_GitHub.png">
-</picture>
+[![Kemar O. Christie](Kemar_Card_Dark_GitHub.png)](https://kemarchristie.link)
 
 ###
 
