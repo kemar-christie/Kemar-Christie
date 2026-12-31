@@ -1,6 +1,11 @@
-# Hi there 👋, Welcome!
+# Hi there👋, Welcome!
 
-<img width="1000" height="585" alt="My Business Card MAIN   RESIZED (GitHub Readme Background)" src="https://github.com/user-attachments/assets/ebab5617-ffac-4227-ab7b-57369ea44815" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="Kemar_Card_QR_Dark.png">
+  <img width="100%" alt="Kemar O. Christie, Junior Quality Assurance Engineer, kemarchristie.link" src="Kemar_Card_QR_Light.png">
+</picture>
+
+###
 
 Detail-oriented **Junior Quality Assurance Engineer** with **1 year** of hands-on experience in **software testing** and a strong focus on **delivering high-quality applications**. Experienced in both **manual** and **automated** testing across **web** and **mobile** platforms, with practical exposure to tools such as **Playwright, Appium, Selenium WebDriver, qTest, Cucumber, BrowserStack, and Burp Suite**. Proficient in **Java, JavaScript, TypeScript, and SQL**, with additional scripting experience in **Bash** and **PowerShell**. Knowledgeable in CI/CD pipelines and DevOps practices, with experience in cloud environments, including **Google Cloud Platform (GCP)**. A collaborative team player with experience using **Jira, Trello, Git, and GitHub** for defect tracking and version control, as well as design tools to support UI/UX validation. Skilled at leveraging AI tools to improve testing workflows, automation efficiency, and development productivity.
 
